@@ -24,7 +24,7 @@ NOTES:
 STEPS
 
 	STEP 1:	DEFINE RADAR AND RAINCELL PARAMETERS
-		in src/analysis.c in the function intial_test_environment():
+		in src/analysis.c in the function intialize_test_environment():
 		setup the correct radars (position, resolutions, frequencies, etc.) using the create_radar() function
 			add each radar to the radar list.
 		setup the correction rain evolution parameters when the function fill_VPR_params() is called
@@ -55,7 +55,7 @@ CASE STUDY 1
 		run the following code to make an executable bash script: 
 			chmod +x combi_test.sh
 		then run the script using 
-			./combi_text.sh
+			./combi_test.sh
 
 		In the outputs/ folder:
 			- the simulated measurements of the RHI's are stored (cg_att_corr_measurements*.txt)
@@ -94,7 +94,7 @@ CASE STUDY 1
 
 		OR: run the following bash script:
 
-			for f in data_vis/*.py; do ["$f"="stylesheet.py"] && continue; python "$f"; done
+			for f in data_vis/*.py; do ["$f" = "data_vis/stylesheet.py"] && continue; python "$f"; done
 
 
 ==================
