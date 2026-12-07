@@ -1,4 +1,4 @@
-#include "control_centre.h"
+#include "command_centre.h"
 #include "common.h"
 #include "radars.h"
 #include "material_coords_raincell.h"
@@ -43,10 +43,8 @@ FILE *open_log_file_with_timestamp() {
     char logs_dir[256];
     snprintf(logs_dir, sizeof(logs_dir), "logs%s", g_worker_id);
     
-    // This is wrong - strftime needs a format string and writes to filename
-    // But you're passing logs_dir as the format
     char actual_filename[512];
-    strftime(actual_filename, sizeof(actual_filename), "control_centre_%Y-%m-%d_%H-%M-%S.log", t);
+    strftime(actual_filename, sizeof(actual_filename), "command_centre_%Y-%m-%d_%H-%M-%S.log", t);
     snprintf(filename, sizeof(filename), "%s/%s", logs_dir, actual_filename);
 
     FILE *log_file = fopen(filename, "a");

@@ -1,5 +1,5 @@
-#ifndef CONTROL_CENTRE_H
-#define CONTROL_CENTRE_H
+#ifndef COMMAND_CENTRE_H
+#define COMMAND_CENTRE_H
 
 #include <stdbool.h>
 #include <stdio.h>
@@ -52,5 +52,5 @@ void monitor_and_process_inputs(const VPR *vpr_strat,const VPR_params *params, V
 void monitor_and_process_inputs_multi_radar(const VPR *vpr_strat,const VPR_params *params, VPR *vpr_conv);
 
 
-#endif // CONTROL_CENTRE_H
+#endif // COMMAND_CENTRE_H
 

@@ -18,7 +18,7 @@
 #include "vertical_profiles.h"
 #include "radars.h"
 #include "processing.h"
-#include "control_centre.h"
+#include "command_centre.h"
 #include "analysis.h"
 
 // External globals (defined in your code)

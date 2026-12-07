@@ -36,7 +36,7 @@ STEPS
 		in src/command_centre.c create a generate_commands_file_*() function which suits your needs.
 		for each radar defined previously, define a scanning pattern done in the 5 minute interval.
 		The existing generate_commands_file*() functions can be used as guidance.
-		Do not forget to also define the new function prototype in the include/control_centre.h file. (the "function_type function(arguments);" not anything within the curly brackets in the .c file.)
+		Do not forget to also define the new function prototype in the include/command_centre.h file. (the "function_type function(arguments);" not anything within the curly brackets in the .c file.)
 
 	STEP 3: DEFINE THE SUBSEQUENT PROCESSING CHAIN(S) USING THE PRODUCED RADAR DATA
 		in src/processing.c create a compute_display_grid_*() function which suits your needs.
