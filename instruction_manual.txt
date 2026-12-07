@@ -24,7 +24,7 @@ NOTES:
 STEPS
 
 	STEP 1:	DEFINE RADAR AND RAINCELL PARAMETERS
-		in src/analysis.c in the function intialize_test_environment():
+		in src/analysis.c in the function initialize_test_environment():
 		setup the correct radars (position, resolutions, frequencies, etc.) using the create_radar() function
 			add each radar to the radar list.
 		setup the correction rain evolution parameters when the function fill_VPR_params() is called
@@ -94,7 +94,7 @@ CASE STUDY 1
 
 		OR: run the following bash script:
 
-			for f in data_vis/*.py; do ["$f" = "data_vis/stylesheet.py"] && continue; python "$f"; done
+			for f in data_vis/*.py; do [ "$f" = "data_vis/stylesheet.py" ] && continue; python "$f"; done
 
 
 ==================
