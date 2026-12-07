@@ -407,7 +407,6 @@ const Radar* find_radar_by_id_ONLY(int idA);
 
 
 Bounding_box* create_bounding_box_for_polar_box(const Polar_box* p_box, const Radar** radars, int num_radars);
-Bounding_box* create_bounding_box_for_polar_box_EZ(const Polar_box* p_box);
 
 double calculate_height_of_beam_at_range(double range, double elevation, double height_of_radar);
 

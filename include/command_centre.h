@@ -42,7 +42,6 @@ bool read_command_file_once_multi_radar(const char *filename, const VPR *vpr_str
 
 
 // Command generation
-void generate_commands_file(int file_index, double start_time);
 void generate_commands_file_vol_rhi_A(int file_index, double start_time);
 void generate_commands_file_model_description(int file_index, double start_time); 
 
